@@ -1,9 +1,7 @@
 # MicroClimate — A Local Climate Analysis and Visualisation Tool
 
 MicroClimate is a Streamlit web application for exploring daily weather data for
-locations in the United Arab Emirates. It was built as a Grade 11 Computer Science
-capstone project and uses real **NASA POWER** data on request, together with a
-clearly labelled synthetic sample for offline demonstrations.
+locations in the United Arab Emirates.
 
 ---
 
@@ -46,9 +44,6 @@ so a new NASA retrieval or CSV upload updates every view.
 | **Anomaly detection** | Z-score and/or IQR detection with a calendar-month or whole-dataset baseline. Statistical outliers are reported separately from physically impossible values. |
 | **Correlation analysis** | Temperature–humidity and temperature–rainfall scatter plots, Pearson and Spearman coefficients, p-values and plain-language interpretation. Correlation is explicitly distinguished from causation. |
 | **Data management** | NASA POWER retrieval, CSV upload and validation, saved datasets, data viewer, processed-CSV download and analysis-summary download. |
-
-The design uses a light workspace, white cards, red accents and a consistent chart
-style. Sidebar navigation collapses automatically on narrow screens.
 
 ---
 
