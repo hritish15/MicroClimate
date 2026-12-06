@@ -1,20 +1,3 @@
-"""
-MicroClimate — A Local Climate Analysis and Visualisation Tool
-==============================================================
-
-A Grade 11 Computer Science capstone project that retrieves daily weather
-data from NASA POWER, validates and stores it, and presents climate analysis
-through an interactive Streamlit dashboard.
-
-Run with:
-    streamlit run app.py
-
-Data source:
-    NASA POWER daily point API (gridded meteorological estimates).
-
-The bundled weather_data.csv is an ILLUSTRATIVE synthetic dataset. It is
-clearly labelled as such and is not presented as real observations.
-"""
 
 from __future__ import annotations
 
